@@ -1,68 +1,35 @@
-<div align="center">
+<img src="./hero.svg?v=1" alt="Manoj Kumar Sinha · AI engineering and automation" width="100%" />
 
-<!-- 🎬 HERO — Video viewfinder + name + cycling roles -->
-<img src="./hero.svg?v=1" alt="Hi, I'm Manoj Kumar Sinha — Gen AI & Agentic Developer" width="100%"/>
+# Hi, I'm Manoj Kumar Sinha
 
-<br/><br/>
+I build voice agents and tools that automate repetitive work. At **NIT Raipur**, I used n8n to automate literature searches and extract data from research papers. I study Computer Science and Engineering (Data Science) at **CSVTU Bhilai**.
 
-<!-- 🧠 LEFT: What I build (Gen AI & Voice)   •   🏃 RIGHT: Life & Leadership beyond the terminal -->
-<img src="./about-life.svg?v=1" alt="What I build, research, and life beyond the terminal" width="100%"/>
+**Open to a six-month internship** in applied AI or software engineering, on-site or remote. [Email me](mailto:mksinha77756@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mksinnha/)
 
-<br/><br/>
+## Selected projects
 
-<!-- ⚛️ TECH STACK — Orbiting core & categorized chip grid -->
-<img src="./stack.svg?v=2" alt="Tech stack — Gen AI, Voice, Cloud & ML" width="100%"/>
+### [ResolveLoop](https://github.com/mksinha01/COMPANY-FEEDBACK-Al-AGENT) · Customer support
 
-<br/><br/>
+A customer reports a duplicate charge. The workflow routes the message to the billing team on Telegram. A teammate replies and types `/resolve` to email the customer and close the ticket.
 
-<!-- 🪪 DEVELOPER ID + LIVE DASHBOARD -->
-<img src="./id-dashboard.svg?v=1" alt="Developer ID and telemetry dashboard" width="100%"/>
+I built the routing in **n8n** with three categories (billing, technical and general) and a **Groq** fallback for uncertain classifications.
 
-<br/><br/>
+### [BioAstronautics Dataset](https://github.com/mksinha01/BioAstronautics-Dataset) · Research automation
 
-</div>
+I built a workflow to turn papers on simulated microgravity into a structured dataset for a systematic review. It combines **Python** and **n8n** with **Llama 3.3** on Groq to extract study details for comparison.
 
-## 🚀 Featured Builds & Research
+### [AI Avatar Counsellor](https://github.com/mksinha01/AI_AVATAR-XP) · Conversational AI
 
-| Project | What it is | Tech Stack | Status / Stars |
-| :--- | :--- | :--- | :---: |
-| [**AI Chatbot with Memory**](https://github.com/mksinha01) | Context-aware RAG chatbot with persistent ChromaDB memory, custom RetrievalQA chains & automated context summarization | `LangChain` `OpenAI` `ChromaDB` `Python` | ⚡ Production |
-| [**AI Avatar Counsellor**](https://github.com/mksinha01/AI_AVATAR-XP) | Real-time voice avatar for student guidance combining Pipecat audio pipelines with LangChain memory | `LangChain` `Pipecat` `OpenCV` `Python` | 🎙️ Live Demo |
-| [**LiveKit Voice Agent**](https://github.com/mksinha01/livekit-frontend-with-backend-for-use-anywhere-) | Sub-second real-time voice AI agent over WebRTC via LiveKit, Pipecat audio pipeline & ElevenLabs TTS | `LiveKit` `WebRTC` `ElevenLabs` `Docker` | ⚡ Sub-second |
-| [**Company Feedback AI Agent**](https://github.com/mksinha01/COMPANY-FEEDBACK-Al-AGENT) | Autonomous tool-calling agent collecting multi-channel feedback, running sentiment analysis & routing to Slack | `LangChain` `n8n` `Docker` `Slack API` | ⭐ 4 |
-| [**MARK3 — Voice Assistant**](https://github.com/mksinha01/MARK3) | JARVIS-inspired real-time AI assistant powered by GroqCloud's ultra-fast LLMs (LLaMA-3) | `Python` `GroqCloud` `LLaMA-3` `Speech` | ⭐ 1 |
-| [**BioAstronautics Dataset**](https://github.com/mksinha01/BioAstronautics-Dataset) | Simulated-microgravity research systematic review & n8n automated literature extraction via Groq Llama-3.3-70B | `Python` `Groq` `Llama-3.3` `n8n` | 🔬 Research |
-| [**Outbound Voice Caller**](https://github.com/mksinha01/outbound-caller-python) | Autonomous voice calling agent utilizing SIP and Dispatch APIs for automated outbound conversations | `Python` `SIP API` `Dispatch` `Voice AI` | 📞 Outbound |
-| [**MoneyBuddy**](https://github.com/mksinha01/MoneyBuddy) | Campus Cash Coach personal finance manager designed specifically for university students | `TypeScript` `React` `Finance` | ⭐ 2 |
+Students can ask a question aloud and follow up without repeating the context. I connected **Pipecat** for real-time audio with **LangChain** for conversation memory and **OpenCV** for the avatar.
 
-<br/>
+## More work
 
-<div align="center">
+- [LiveKit Voice Agent](https://github.com/mksinha01/livekit-frontend-with-backend-for-use-anywhere-) — A browser-based voice agent using WebRTC and ElevenLabs speech synthesis.
+- [MoneyBuddy](https://github.com/mksinha01/MoneyBuddy) — A React and TypeScript app for students to manage their spending.
 
-## 🌃 My Contribution City
+<details>
+<summary>My GitHub contributions in 3D</summary>
 
-*Every commit builds another tower — rebuilt automatically every day.*
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D view of my GitHub contributions" width="100%" />
 
-<br/>
-
-<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution city" width="100%"/>
-
-<br/><br/>
-
-<!-- 💌 LET'S CONNECT -->
-<img src="./connect.svg?v=1" alt="Let's connect" width="100%"/>
-
-<a href="https://github.com/mksinha01"><img src="https://img.shields.io/badge/GitHub-22d3ee?style=for-the-badge&logo=github&logoColor=0d0e16" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/mksinnha/"><img src="https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge&logo=linkedin&logoColor=0d0e16" alt="LinkedIn"/></a>
-<a href="mailto:mksinha77756@gmail.com"><img src="https://img.shields.io/badge/Email-f472b6?style=for-the-badge&logo=gmail&logoColor=0d0e16" alt="Email"/></a>
-<a href="https://wa.me/916267835219"><img src="https://img.shields.io/badge/WhatsApp-34d399?style=for-the-badge&logo=whatsapp&logoColor=0d0e16" alt="WhatsApp"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=mksinha01&color=22d3ee&style=for-the-badge&label=PROFILE+VIEWS&base=548" alt="Profile views"/>
-
-<br/>
-
-**Engineering intelligence with persistent memory and autonomous reasoning.** ⚡
-
-</div>
+</details>
